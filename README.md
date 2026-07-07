@@ -20,6 +20,12 @@ building support for a specific device.
    and select "Generic MIDI Controller" under the "Community" vendor.
 4. Assign your MIDI device's input/output ports.
 
+## Features
+
+- Logs every incoming MIDI message to the Controller Script console.
+- Resets all track volumes to 0 dB (unity gain): send MIDI CC 20 (any
+  channel, any value) from your controller.
+
 ## Development
 
 - `GenericController.control.js` is the entry point Bitwig loads.
