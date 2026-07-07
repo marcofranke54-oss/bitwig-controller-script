@@ -27,3 +27,7 @@ building support for a specific device.
   the Controller Script console (**Settings > Controllers > Show Console**).
 - See the [Bitwig Control Surface API docs](https://github.com/teotigraphix/Bitwig-Studio-API-Documentation)
   for the full API surface.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
